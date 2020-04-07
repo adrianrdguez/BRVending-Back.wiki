@@ -30,7 +30,7 @@ POST http://localhost:3000/api/auth/signup
 | GET    | `me/clients/:clientId/orders`          | Get All Client's Orders     |
 | GET    | `me/clients/:clientId/orders/:orderId` | Get One Client's Order      |
  
-### ORDER ENDPOINTS
+## ORDER ENDPOINTS
 
 | METHOD | URL                  | What does it do  |
 | ------ | -------------------- | ---------------- |
@@ -40,7 +40,16 @@ POST http://localhost:3000/api/auth/signup
 | PUT    | `me/orders/:orderId` | Update Order     |
 | DELETE | `me/orders/:orderId` | Delete Order     |
 
-### PRODUCTS ENDPOINTS
+## PRODUCT CATEGORIES ENDPOINTS
+
+| METHOD | URL                      | What does it do 
+| ------ | ------------------------ | -------------------
+| GET    | `me/products/categories` | Get All Products Categories
+| POST   | `me/products/categories` | Create One Products Category
+| DELETE | `me/products/categories/:categoryId` | Delete One Products Category
+| PUT    | `me/products/categories/:categoryId` | Update One Products Category
+
+## PRODUCTS ENDPOINTS
 
 | METHOD | URL                      | What does it do     |
 | ------ | ------------------------ | ------------------- |
